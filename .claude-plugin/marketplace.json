@@ -9,21 +9,21 @@
     {
       "name": "muagba-opencode",
       "description": "Права и ночные запреты, защита путей, гейт проверки на Stop, журнал агентов, роли architect/researcher/implementer/reviewer/acceptance, каркас проекта и настройка.",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "source": {
         "source": "github",
         "repo": "simbioz-team/muagba-opencode",
-        "ref": "v0.3.0"
+        "ref": "v0.3.1"
       }
     },
     {
       "name": "docsys-opencode",
       "description": "Документация проекта: контракт метаданных, реестры INDEX.md и TAGS.md, детерминированная пересборка, пять проверок и выгрузка в Google Drive.",
-      "version": "0.4.3",
+      "version": "0.4.4",
       "source": {
         "source": "github",
         "repo": "simbioz-team/docsys-opencode",
-        "ref": "v0.4.3"
+        "ref": "v0.4.4"
       }
     }
   ]
