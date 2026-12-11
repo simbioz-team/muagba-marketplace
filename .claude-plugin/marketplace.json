@@ -19,11 +19,11 @@
     {
       "name": "docsys-opencode",
       "description": "Документация проекта: контракт метаданных, реестры INDEX.md и TAGS.md, детерминированная пересборка, пять проверок и выгрузка в Google Drive.",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "source": {
         "source": "github",
         "repo": "simbioz-team/docsys-opencode",
-        "ref": "v0.4.2"
+        "ref": "v0.4.3"
       }
     }
   ]
