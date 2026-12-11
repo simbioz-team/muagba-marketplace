@@ -2,6 +2,15 @@
 
 Формат: [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/).
 
+## [0.1.3] — 2026-12-11
+
+### Изменено
+
+- `muagba-opencode` `0.3.0`: единый источник правил имён веток и деревьев
+  (`.opencode/branch-rules.json`), хук `branch_guard.sh`, проверка
+  `feature`/`branch` в `muagba_dispatch`, деревья `feature-*` в уборщике и
+  новая проба `git.branch-rules` (ломающее: проект должен положить файл).
+
 ## [0.1.2] — 2026-12-11
 
 ### Изменено
