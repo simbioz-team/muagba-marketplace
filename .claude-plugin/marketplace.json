@@ -1,0 +1,30 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "muagba",
+  "description": "База мультиагентной разработки для OpenCode: механика muagba и документация docsys. Плагины ставятся из выпущенных тегов, а не из main.",
+  "owner": {
+    "name": "Rustam"
+  },
+  "plugins": [
+    {
+      "name": "muagba-opencode",
+      "description": "Права и ночные запреты, защита путей, гейт проверки на Stop, журнал агентов, роли architect/researcher/implementer/reviewer/acceptance, каркас проекта и настройка.",
+      "version": "0.2.1",
+      "source": {
+        "source": "github",
+        "repo": "simbioz-team/muagba-opencode",
+        "ref": "v0.2.1"
+      }
+    },
+    {
+      "name": "docsys-opencode",
+      "description": "Документация проекта: контракт метаданных, реестры INDEX.md и TAGS.md, детерминированная пересборка, пять проверок и выгрузка в Google Drive.",
+      "version": "0.4.2",
+      "source": {
+        "source": "github",
+        "repo": "simbioz-team/docsys-opencode",
+        "ref": "v0.4.2"
+      }
+    }
+  ]
+}
