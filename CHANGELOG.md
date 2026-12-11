@@ -12,3 +12,10 @@
 - Подключение через `extraKnownMarketplaces` + `enabledPlugins`,
   `autoUpdate` выключен по умолчанию: база добавляет запреты, обновление
   должно быть осознанным.
+
+### Проверено
+
+- OpenCode 2.5.1 CLI не читает `extraKnownMarketplaces`/`enabledPlugins`:
+  `plugin list` плагины маркетплейса не видит, `plugin add name@marketplace`
+  уходит в npm. Рабочая замена — `github:...#semver:^X.Y.0`: плагин
+  ставится на тег и обновляется внутри диапазона.
